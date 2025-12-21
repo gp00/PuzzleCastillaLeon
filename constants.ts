@@ -8,7 +8,7 @@ export const PROVINCES: Province[] = [
     id: 'leon',
     name: 'León',
     color: '#cca57b',
-    imageUrl: '/images/Leon.png',
+    imageUrl: './images/Leon.png',
     centerX: 200,
     centerY: 120,
     dropZone: {
@@ -21,7 +21,7 @@ export const PROVINCES: Province[] = [
     id: 'palencia',
     name: 'Palencia',
     color: '#d63384',
-    imageUrl: '/images/Palencia.png',
+    imageUrl: './images/Palencia.png',
     centerX: 390,
     centerY: 180,
     dropZone: {
@@ -34,7 +34,7 @@ export const PROVINCES: Province[] = [
     id: 'burgos',
     name: 'Burgos',
     color: '#e08e0b',
-    imageUrl: "/images/Burgos.png",
+    imageUrl: "./images/Burgos.png",
     centerX: 520,
     centerY: 160,
     dropZone: {
@@ -47,7 +47,7 @@ export const PROVINCES: Province[] = [
     id: 'zamora',
     name: 'Zamora',
     color: '#198754',
-    imageUrl: "/images/Zamora.png",
+    imageUrl: "./images/Zamora.png",
     centerX: 200,
     centerY: 270,
     dropZone: {
@@ -60,7 +60,7 @@ export const PROVINCES: Province[] = [
     id: 'valladolid',
     name: 'Valladolid',
     color: '#146c43',
-    imageUrl: "/images/Valladolid.png",
+    imageUrl: "./images/Valladolid.png",
     centerX: 350,
     centerY: 280,
     dropZone: {
@@ -73,7 +73,7 @@ export const PROVINCES: Province[] = [
     id: 'soria',
     name: 'Soria',
     color: '#0d6efd',
-    imageUrl: "/images/Soria.png",
+    imageUrl: "./images/Soria.png",
     centerX: 650,
     centerY: 310,
     dropZone: {
@@ -86,7 +86,7 @@ export const PROVINCES: Province[] = [
     id: 'segovia',
     name: 'Segovia',
     color: '#0f4c9c',
-    imageUrl: "/images/Segovia.png",
+    imageUrl: "./images/Segovia.png",
     centerX: 480,
     centerY: 360,
     dropZone: {
@@ -99,7 +99,7 @@ export const PROVINCES: Province[] = [
     id: 'salamanca',
     name: 'Salamanca',
     color: '#883d78',
-    imageUrl: "/images/Salamanca.png",
+    imageUrl: "./images/Salamanca.png",
     centerX: 210,
     centerY: 390,
     dropZone: {
@@ -112,7 +112,7 @@ export const PROVINCES: Province[] = [
     id: 'avila',
     name: 'Ávila',
     color: '#fbb918',
-    imageUrl: "/images/Avila.png",
+    imageUrl: "./images/Avila.png",
     centerX: 380,
     centerY: 440,
     dropZone: {

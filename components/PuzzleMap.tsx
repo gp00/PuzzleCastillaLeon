@@ -91,7 +91,7 @@ const PuzzleMap: React.FC<PuzzleMapProps> = ({ placedProvinces, onPieceDrop, deb
                 {/* Base Map Image with Async Decoding Optimization */}
                 <img
                     ref={mapImageRef}
-                    src="/images/Mapa_CL.png"
+                    src="./images/Mapa_CL.png"
                     alt="Mapa de Castilla y León"
                     className="w-full h-full object-contain pointer-events-none"
                     decoding="async"
@@ -113,7 +113,7 @@ const PuzzleMap: React.FC<PuzzleMapProps> = ({ placedProvinces, onPieceDrop, deb
                     return (
                         <img
                             key={`overlay-${p.id}`}
-                            src={`/images/Mapa_${normalizedName}.png`}
+                            src={`./images/Mapa_${normalizedName}.png`}
                             alt={`Capa ${p.name}`}
                             className="absolute inset-0 w-full h-full object-contain pointer-events-none z-10 animate-[popIn_0.4s_ease-out]"
                             decoding="async"
